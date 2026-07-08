@@ -4,7 +4,6 @@ Overview
 
 This is a computer vision application that automatically detects and reads seven-segment digital instrument displays using a fine-tuned YOLOv8 model. The system supports image upload, webcam-based monitoring, experiment logging, live visualization, and automated report generation, reducing manual data recording during laboratory experiments.
 
-⸻
 
 Features
 
@@ -18,7 +17,6 @@ Features
 * Automatic experiment statistics (minimum, maximum, average).
 * PDF report generation for laboratory experiments.
 
-⸻
 
 Tech Stack
 
@@ -30,7 +28,6 @@ Tech Stack
 * Matplotlib
 * Roboflow
 
-⸻
 
 Project Structure
 
@@ -49,7 +46,6 @@ Project Structure
 ├── LabVision_Report.pdf
 └── yolov8n.pt
 
-⸻
 
 How It Works
 
@@ -61,7 +57,6 @@ How It Works
 6. The dashboard visualizes readings over time and generates experiment statistics.
 7. A PDF report can be exported after the experiment.
 
-⸻
 
 Installation
 
@@ -74,7 +69,6 @@ Install dependencies:
 
 pip install -r requirements.txt
 
-⸻
 
 Running the Application
 
@@ -82,7 +76,6 @@ Launch the Streamlit application:
 
 streamlit run app.py
 
-⸻
 
 Model
 
@@ -91,7 +84,6 @@ Model
 * Task: Seven-segment digit detection
 * Training Dataset: Custom dataset annotated using Roboflow
 
-⸻
 
 Sample Workflow
 
@@ -102,7 +94,6 @@ Sample Workflow
 * View live graphs and experiment statistics.
 * Export a PDF report.
 
-⸻
 
 Future Improvements
 
